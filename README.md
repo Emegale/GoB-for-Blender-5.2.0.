@@ -22,7 +22,7 @@
 
 ## Установка
 
-1. Скачайте архив с релизом: [Releases](https://github.com/Emegale/GoB-for-Blender-5.2.0/releases).
+1. Скачайте архив с релизом: [Releases]([https://github.com/Emegale/GoB-for-Blender-5.2.0/releases](https://github.com/Emegale/GoB-for-Blender-5.2.0.)).
 2. Откройте Blender → **Edit → Preferences → Add-ons**.
 3. Нажмите **Install…** и выберите скачанный `.zip`. или просто перетащите архив в окно с аддоном для установки.
 4. Активируйте аддон (поставьте галочку).
@@ -74,7 +74,7 @@ Pull requests принимаются, если они:
 
 ## Ссылки
 
-- 📦 [Скачать последний релиз](https://github.com/Emegale/GoB-for-Blender-5.2.0/releases)
+- 📦 [Скачать последний релиз]([https://github.com/Emegale/GoB-for-Blender-5.2.0/releases](https://github.com/Emegale/GoB-for-Blender-5.2.0.))
 - 🐙 [Оригинальный GoB на GitHub](https://github.com/JoseConseco/GoB)
 - 📚 [Официальная страница GoB на Blender Extensions](https://extensions.blender.org/add-ons/gob/)
 
